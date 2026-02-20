@@ -1,6 +1,6 @@
 # 🚌 Bus Reservation App (Alsa Clone)
 
-Este proyecto es un clon funcional de la plataforma de reserva de billetes de autobús de Alsa, desarrollado con tecnologías modernas de web. Simula el flujo completo de compra, desde la búsqueda de viajes hasta el pago final.
+Este proyecto es un clon funcional de la plataforma de reserva de billetes de autobús como Alsa, desarrollado con tecnologías modernas de web. Simula el flujo completo de compra, desde la búsqueda de viajes hasta el pago final.
 
 ## 🚀 Tecnologías Utilizadas
 
